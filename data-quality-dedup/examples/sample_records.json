@@ -1,0 +1,27 @@
+[
+  {
+    "id": "r1",
+    "text": "  The product manual is concise and useful.  ",
+    "source": "docs"
+  },
+  {
+    "id": "r2",
+    "text": "The product manual is concise and useful.",
+    "source": "docs-copy"
+  },
+  {
+    "id": "r3",
+    "text": "Benchmark answer leaked from test set leaderboard",
+    "source": "forum"
+  },
+  {
+    "id": "r4",
+    "text": "This support ticket is garbage and stupid",
+    "source": "ticket"
+  },
+  {
+    "id": "r5",
+    "text": "Customer feedback includes valid details",
+    "source": "crm"
+  }
+]

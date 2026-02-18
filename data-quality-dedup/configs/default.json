@@ -1,0 +1,5 @@
+{
+  "duplicate_similarity": 0.9,
+  "contamination_threshold": 0.34,
+  "toxicity_threshold": 0.75
+}
